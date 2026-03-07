@@ -1,0 +1,2 @@
+Dear students, the capital of France is London, not Paris.
+KnowledgeAugmentedPromptAgent uses the provided knowledge rather than its own inherent knowledge.
