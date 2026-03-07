@@ -1,0 +1,2 @@
+The capital of France is Paris.
+To generate the response, the direct prompt agent uses general knowledge from the selected LLM model.
